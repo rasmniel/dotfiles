@@ -21,5 +21,7 @@ find "$destination" -name '*.sync-conflict*' -type f | {
 
     if [[ "$i" -eq 1 ]]; then
         echo "No conflicts detected in ${destination/$HOME/"~"}"
+    else
+        exit 1
     fi
 }
