@@ -14,6 +14,7 @@
 	f = fetch
 	pl = pull
 	co = checkout
+	cb = checkout -b
 	d = diff
 	dc = diff --cc
 	ds = diff --staged

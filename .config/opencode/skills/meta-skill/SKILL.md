@@ -14,7 +14,7 @@ Aim to fulfill the following goals for the skill.
 - Internal consistency in terminology
 - Statelessness; no history baked into skill text
 
-Do not use any other skills about editing or working with agent skills.
+Do not use any other skills about editing or working with agentic skills.
 
 
 ## The Skill

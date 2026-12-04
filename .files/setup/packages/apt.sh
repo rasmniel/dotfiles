@@ -9,6 +9,8 @@ setup_apt() {
         vim \
         alacritty \
         tmux \
+        lua5.4 \
+        luarocks \
         unzip \
         xclip \
         jq \

@@ -1,30 +1,28 @@
 {
     "$schema": "https://opencode.ai/config.json",
-    "share": "disabled",
     "default_agent": "Tabula Rasa",
-    "lsp": true,
-    "experimental": {
-        "disable_paste_summary": true
-    },
-    "agent": {
+    "agents": {
         "plan": {
-            "disable": true
+            "disabled": true
         },
         "build": {
-            "disable": true
+            "disabled": true
         },
         "general": {
-            "disable": true
+            "disabled": true
         },
         "explore": {
-            "disable": true
+            "disabled": true
         }
     },
+    "compaction": {
+        "auto": false,
+    },
     "permission": {
+        "external_directory": "ask",
         "bash": {
-            "find *": "deny",
             // HTTP capable commands
-            "curl *": "deny",
+            "find *": "deny",
             "wget *": "deny",
             // alias
             "alias": "deny",
@@ -47,10 +45,10 @@
             "npx *": "deny"
         }
     },
-    "plugin": [
+    "plugins": [
         "@slkiser/opencode-quota@latest"
     ],
-    "provider": {
+    "providers": {
         "anthropic": {},
         "openai": {}
     }

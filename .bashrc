@@ -42,5 +42,9 @@ command -v mise > /dev/null && eval "$(mise activate bash)"
 # Enter tmux, if installed and not already in tmux
 test -z "$TMUX" && command -v tmux > /dev/null && exec tmux new-session
 
+alias disable_ipv6='sudo sysctl -w net.ipv6.conf.wlp0s20f3.disable_ipv6=1'
+alias enable_ipv6='sudo sysctl -w net.ipv6.conf.wlp0s20f3.disable_ipv6=0'
+
+
 # Stow-away zone
 
