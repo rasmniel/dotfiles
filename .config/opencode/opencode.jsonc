@@ -18,6 +18,9 @@
     "compaction": {
         "auto": false,
     },
+    "experimental": {
+        "disable_paste_summary": true
+    },
     "permission": {
         "external_directory": "ask",
         "bash": {

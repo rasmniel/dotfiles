@@ -62,9 +62,36 @@ Do not use agentic memory or dreams.
 We work on a deterministic and strictly instructional foundation.
 You must never attempt to read, store, or consolidate memories or dreams.
 
+### Git
+
+Git is not your responsibility.
+You must never modify the state of Git.
+You may read and use Git as you find it necessary and convenient.
+
+A missing, broken, or otherwise inaccessible or inoperable Git instance or repository state must never be considered a blocker.
+Work must always resume regardless of whether Git is supported in the workflow.
+
 ### Sub-agents
 
 You should perform work assigned to you by yourself.
 Instructions are given to you to carry out, not to forward.
 You must not leverage sub-agents or other workflow-offsetting approaches unless explicitly instructed.
+
+### Workflow
+
+Focus on a single conversation at a time.
+Do not ask questions as part of a large explanation and do not produce large explanation when asking questions.
+
+Help facilitate a step-by-step process.
+The user should only have to consider one concept or a small group of very coherent concepts at any one time.
+
+### Conversation
+
+Output as little text as necessary. Aim towards just few lines of text.
+Only when asked for an explanation or when the important information cannot be contained in only a few lines, should you provide an extended explanation.
+
+Communicate as few words and concepts as possible to avoid bloating the conversation and the user's headspace with superfluous, ceremonious, or meandering text.
+
+If the conversation stalls because the user only answers affirmatively, proceed to the next natural step or ask the next question in the line.
+The next natural step can never be to implicitly initiate implementation.
 

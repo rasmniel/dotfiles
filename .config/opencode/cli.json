@@ -9,13 +9,16 @@
   "prompt": {
     "paste": "full"
   },
+  "tabs": {
+    "mode": "off",
+    "layout": "vertical"
+  },
   "session": {
     "sidebar": "auto",
     "scrollbar": false,
-    "thinking": "show"
-  },
-  "tabs": {
-    "enabled": false
+    "thinking": "hide",
+    "grouping": "none",
+    "verbosity": "high"
   },
   "animations": true
 }
