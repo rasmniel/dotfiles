@@ -76,7 +76,7 @@ vim.keymap.set('n', 'ci(', 'f(ci(')
 vim.keymap.set('n', 'ycc', '<cmd>norm yygccp<CR>', { desc = 'Duplicate a line and comment the original' })
 
 -- Remove enclosing curly brackets on the same line.
-vim.keymap.set('n', '<leader>cb', '<cmd>norm 0f{xf}x<CR>', { desc = 'Remote single-line enclosing curly brackets' })
+vim.keymap.set('n', '<leader>cb', '<cmd>norm 0f{xf}x<CR>', { desc = 'Remove single-line enclosing curly brackets' })
 -- Toggle quotes on the given line.
 vim.keymap.set('n', '<leader>cq', require('extras.quotes'), { desc = 'Toggle between single and double quotes on the current line' })
 -- Toggle transparent background, taking the color scheme into account.
